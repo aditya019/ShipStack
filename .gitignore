@@ -1,0 +1,26 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Maven / Java
+target/
+*.class
+
+# Node
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+
+# Zip
+*.zip
