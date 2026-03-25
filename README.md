@@ -33,10 +33,12 @@ It enables users to **deploy, manage, monitor, and debug containerized applicati
   - Live status updates
   - Logs modal and metrics integration
 
-- ⚙️ **CI/CD Integration**
-  - GitHub-based version control workflow
-  - Project structured for automated build, containerization, and deployment
-  - Release-oriented development with versioned milestones such as **v1.0**
+- ⚙️ **CI/CD Pipeline**
+  - Automated build and deployment using GitHub Actions
+  - Docker-based containerization for frontend and backend
+  - Image publishing to container registry
+  - Automated deployment to Kubernetes cluster
+  - Versioned releases (v1.0)
 
 ---
 
@@ -78,12 +80,10 @@ Prometheus → Grafana
 
 ---
 
-## 🧭 Roadmap & Future Vision
+## 🧭 Future Enhancements
 
-- **CI/CD Integration:** Automated pipelines via GitHub Actions
-- **Self-Hosting:** Dockerizing the ShipStack platform itself for deployment on Kubernetes
-- **Advanced Routing:** Ingress-based routing for a cleaner production deployment model
-- **Platform Enhancements:** Continued improvements around observability, deployment flow, and developer experience
+- Advanced Routing: Ingress-based routing for a cleaner production deployment model
+- Platform Enhancements: Continued improvements around observability, deployment flow, and developer experience
 
 ---
 
@@ -98,7 +98,7 @@ Includes:
 - Logs
 - Monitoring integration
 - Frontend dashboard
-- CI/CD-ready project structure
+- CI/CD pipeline
 
 ---
 
